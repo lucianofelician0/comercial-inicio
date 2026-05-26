@@ -1,0 +1,237 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,300;0,400;0,700;0,900;1,100;1,300;1,400;1,700;1,900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Lato" sans-serif; 
+}
+body{
+    background-color: #faf5f5;
+}
+
+/* CLASSES DE ESTILIZAÇÃO GERAIS */
+
+/* CLASSE DE ESTILO DE BUTÃO */
+.cta{
+ width: 140px;
+    height: 30px;
+    border-radius: 5%;
+    cursor: pointer;
+    border: 1px solid rgb(66, 64, 64);
+    transition: .5s;
+    background-color: transparent;
+    color: white;
+    
+}
+
+.cta:hover{
+     color: black;
+    background-color:#fce51377;
+    
+}
+
+.interface{
+    max-width: 1280px;
+    margin: 0 auto;
+}
+/* ESTILO DO HEADER */
+
+header{
+    background-color: transparent;
+    width: 100vw;
+    height: 10%;
+    padding: 20px 0;
+    position: fixed;
+    color: #ffffff;
+    
+}
+
+header .interface{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+header .logo img{
+    max-width: 60px;
+    height: auto;
+    border-radius: 50%;
+}
+header .menu-desktop nav ul{
+    list-style-type: none;
+}
+
+header .menu-desktop nav ul li{
+    display: inline-block;
+    margin: 0 40px;
+    font-weight: 500;
+}
+
+header .menu-desktop nav ul li a{
+    text-decoration: none;
+    color: #ffffff;
+    display: inline-block;
+    font-size: 1.2rem;
+    transition: 0.3s;
+    padding-bottom: 5px;
+}
+.menu-desktop nav ul li a:hover{
+    color: #fce413;
+    transform: scale(1.05);
+    border-bottom: 2px solid #ffffff;
+    
+}
+
+header .btn-contactos button {
+    width: 140px;
+    height: 50px;
+    border-radius: 5%;
+    cursor: pointer;
+    border: 1px solid rgb(66, 64, 64);
+    transition: .5s;
+    background-color: transparent;
+    color: white;
+    
+}
+
+.btn-contactos button:hover{
+    color: black;
+    background-color:#fce51377;
+    
+
+}
+
+/*  ESTILIZAÇÃO DA SECÇÃO 1 */
+.main-content{
+    width: 100%;
+    height: 100%;
+}
+.main-content .hero-section{
+    background-image: url(/img/bg-inicio-site.jpg);
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+    height: 99vh;
+    color: white;
+}
+
+.main-content .interface{
+    display: flex;
+    align-items: center;
+    height: 80%;
+    background-color: transparent;
+    color: white;
+
+}
+
+.hero-section .interface{
+    display: flex;
+    align-items: center;
+    height: 100%;
+}
+
+/* CLASSE SPAN/  ESTILIZAÇÃO */
+
+
+/* Estilização dos titulos */
+.hero-section .txt-hero h1 {
+    font-size: 4em;
+    line-height: 70px;
+    font-weight: 200;
+    
+
+}
+.hero-section .txt-hero h1 span{
+    display: block;
+    font-weight: 900;
+}
+.hero-section .txt-hero p{
+    font-size: 20px;
+    margin: 20px 0;
+}
+.hero-section .txt-hero p span{
+    display: block;
+}
+
+
+
+/* ESTILIZAÇÃO DA SECCÇÃO BENEFÍCIOS */
+section.beneficios .container{
+    padding: 80px 0;
+}
+section.beneficios .container .img-itens img{
+    max-width: 480px;
+
+}
+
+section.beneficios .container .intens-container{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    color: black;
+    gap: 10%;
+}
+
+.beneficios .intens-container .txt-itens h3{
+    font-size: 3em;
+    line-height: 50px;
+    margin-bottom: 20px;
+}
+.intens-container .txt-itens h3 span{
+    font-weight: 200;
+}
+
+/*  ESTILO DA SECTION DE CONTACTOS */
+section.contacto{
+    background-color: #ffffff;
+    padding: 80px 0;
+}
+section.contacto .txt-contacto, .icons-contacto{
+    width: 50%;
+    text-transform: capitalize;
+}
+
+article.icons-contacto a {  
+    text-decoration: none;
+    display: block;
+}
+article.icons-contacto button{
+    background-color: transparent;
+    border: 2px solid black;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 60%;
+    height: 60px;
+    margin: 0 auto 10px auto;
+    cursor: pointer;
+    transition: 0.5s;
+
+}
+article.icons-contacto button:hover{
+    background-color: black;
+    color: #faf5f5;
+}
+article.icons-contacto button i{
+    font-size: 20px;
+}
+
+.contacto .txt-contacto {
+    color: black;
+
+}
+.contacto .txt-contacto h3{
+    font-size: 2em;
+    margin-bottom: 20px;
+
+}
+
+.contacto .txt-contacto h3{
+    font-weight: 300;
+
+}
+.contacto .txt-contacto h3 span{
+    display: block;
+    font-weight: 700;
+}
